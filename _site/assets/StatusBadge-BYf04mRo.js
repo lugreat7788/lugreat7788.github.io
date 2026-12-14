@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";var t=e();function n({status:e}){return(0,t.jsx)(`span`,{className:`shrink-0 rounded-full border px-2.5 py-0.5 text-[12px] ${e===`可试用`?`text-success border-success/40`:e===`开发中`?`text-primary border-primary/40`:`text-muted-foreground border-border`}`,children:e})}export{n as t};

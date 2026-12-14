@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BkSabwWG.js";var t=e(),n=()=>(0,t.jsx)(`p`,{className:`px-5 py-20 text-center`,children:`文章加载失败，请刷新重试。`});export{n as errorComponent};
